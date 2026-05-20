@@ -6,6 +6,7 @@ public class ExampleScript : MonoBehaviour
     void Start()
     {
         Debug.Log("This should be present in all branches.");
+        Debug.Log("This should be exclusively present in branch 'test1'");
     }
 
     // Update is called once per frame
